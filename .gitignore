@@ -1,0 +1,15 @@
+# Geospatial data & caches
+data/raw/
+data/processed/
+cache/
+*.tif
+*.pbf
+*.zip
+
+# Environments & Python
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
